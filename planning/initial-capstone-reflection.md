@@ -1,1 +1,1 @@
-https://github.com/Amaury-Pena10/edd-capstone-pena-a/tree/main
+https://github.com/Amaury-Pena10/edd-capstone-pena-a/planning
