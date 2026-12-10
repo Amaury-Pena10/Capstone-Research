@@ -43,7 +43,9 @@ The problem could plausibly connect to a physical, digitally controlled prototyp
 The most important compatibility concern is avoiding features that are added only to satisfy the five categories. A future project would also need to fit the semester schedule, budget, classroom rules, and safety requirements. The teacher should review whether all five categories can be used meaningfully after the problem is validated.
 
 ## 7. Limitations, Counterevidence, and Next Steps
-itive personal information and should not conduct unapproved tests. If the local evidence does not support the problem, I should narrow the question, gather more evidence, or reconsider the backup problem.
+The largest limitation is that much of the strongest evidence comes from warehouses and manufacturing workplaces, not school workshops. The product and 5S sources describe existing approaches, but they do not establish that a local user group is dissatisfied with them. It is also possible that the main cause of any difficulty is not the storage container but inconsistent return routines, unclear part names, insufficient training, or inventory practices.
+
+The next step is to ask the teacher for permission to speak with an appropriate workshop user or conduct a limited observation. I should identify the current storage methods, the types of parts involved, and the actual difficulties users report. I should avoid collecting sensitive personal information and should not conduct unapproved tests. If the local evidence does not support the problem, I should narrow the question, gather more evidence, or reconsider the backup problem.
 
 ## 8. Reflection and Assistance Acknowledgment
 
