@@ -75,10 +75,13 @@ I will compare Problem C with the other candidate problems and decide whether it
 I reviewed the research from the previous stages and compared small-parts organization with classroom supply organization and public trash-bin maintenance. I also considered how classroom storage arrangements support access to shared materials.
 
 ### Evidence and decisions
+Manitoba Education's Classroom Organization: The Physical Classroom Environment discusses placing shared supplies in accessible locations, including stations and bins. The earlier research on 5S, small-parts storage, and warehouse picking also supports the importance of clear organization and assigned locations.
 
+I selected Problem C because it connects to engineering classrooms and workshops where students use small hardware and electronic components. Existing bins and organizers address part of the problem, but they do not guarantee that users can quickly identify items or return them correctly.
 
 ### Reflection
+My research changed my understanding of the problem from simply needing more storage to needing a system that improves identification, access, and correct return of materials. The sources make the topic worth investigating, but they do not prove that this problem occurs frequently in my own classroom. I still need local observations and feedback.
 
 ### Next steps
-
+I will ask for permission to observe an engineering workspace, find out which small parts are commonly used, and gather feedback from the teacher or students. I will also try to measure retrieval time, identification accuracy, and correct return rates before deciding on a design.
 
