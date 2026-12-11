@@ -1,6 +1,6 @@
 # Research Log — Problem: Small Parts Organization
 
-## Day 1 — [10/9/26]
+## Day 1 — [12/9/26]
 
 ### Questions and searches
 I investigated why small parts such as screws, nuts, bolts, washers, and electronic components can be difficult to organize and locate. I considered searches about warehouse organization, misplaced inventory, and order-fulfillment errors.
